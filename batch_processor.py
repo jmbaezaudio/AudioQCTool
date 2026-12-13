@@ -24,7 +24,7 @@ At batch level, if the share of quarantined files exceeds a configured
 threshold, the whole batch is recommended for rejection rather than
 cherry-picking clean files out of a bad delivery.
 
-Author: <your name>
+Author: Jose Baez
 License: MIT
 """
 
