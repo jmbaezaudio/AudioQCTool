@@ -1,0 +1,19 @@
+# Plugin state encodes your own tuning work; remove this rule to publish your chain
+*.rpp
+*.RPP
+
+# Audio data and pipeline outputs
+input/
+output/
+repaired/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
